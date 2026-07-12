@@ -17,7 +17,7 @@ public class Person {
     }
 
     public int calculateAge() {
-        return 2025 - year;
+        return 2026 - year;
     }
 
     public String getName() {
